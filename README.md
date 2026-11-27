@@ -2,7 +2,7 @@
 
 Converts iPhone HEIC/HEIF photos to JPEG on upload to the WordPress Media Library. Needs PHP Imagick with HEIC support (real decoding not yet tested).
 
-![Preview](docs/preview.png)
+![Preview](screenshots/preview.png)
 
 ## Install
 
